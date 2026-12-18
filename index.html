@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Bird @ New York</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="game-root" data-testid="game-root">
+      <canvas id="game-canvas" data-testid="game-canvas" width="480" height="640"></canvas>
+
+      <div class="score-hud" data-testid="score-hud">
+        <span id="score-display" data-testid="score-display">0</span>
+        <span class="score-hud__best">Best: <span id="best-score-display" data-testid="best-score-display">0</span></span>
+      </div>
+
+      <div id="start-overlay" class="overlay" data-testid="start-overlay">
+        <h1 class="overlay__title">Flappy Bird @ New York</h1>
+        <p class="overlay__hint">Flap past the skyscrapers and subway trestles.</p>
+        <button id="start-button" data-testid="start-button" type="button">Press Space / Click to Start</button>
+      </div>
+
+      <div id="game-over-overlay" class="overlay overlay--hidden" data-testid="game-over-overlay">
+        <h1 class="overlay__title">Game Over</h1>
+        <p class="overlay__hint" id="final-score-display" data-testid="final-score-display">Score: 0</p>
+        <button id="retry-button" data-testid="retry-button" type="button">Retry</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
